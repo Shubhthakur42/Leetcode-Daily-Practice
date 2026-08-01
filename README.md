@@ -22,12 +22,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
 ## Array
 |  |
@@ -42,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0004-median-of-two-sorted-arrays) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
