@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0485-max-consecutive-ones](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0485-max-consecutive-ones) |
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 ## Binary Search
 |  |
