@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0217-contains-duplicate) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0217-contains-duplicate](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0485-max-consecutive-ones) |
 | [0739-daily-temperatures](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
@@ -93,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0739-daily-temperatures) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
