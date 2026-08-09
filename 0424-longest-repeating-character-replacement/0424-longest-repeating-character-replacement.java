@@ -1,33 +1,33 @@
 class Solution {
-    public int maximum(int[] freq) {
+    public int maxi(int[] freq) {
         int max=Integer.MIN_VALUE;
-        for(int i=0;i<freq.length;i++) {
+        for(int i=0;i<freq.length;i++){
             if(freq[i]>max) max=freq[i];
         }
         return max;
     }
     public int characterReplacement(String s, int k) {
-        int n=s.length();
-        int low=0,high=0;
-        int res=0;
         int[] freq=new int[26];
+        int n=s.length();
+        int high=0,low=0;
+        int ans=0;
         while(high<n) {
             char ch=s.charAt(high);
-            freq[ch-65]++;
-            int maxi=maximum(freq);
+            freq[ch-'A']++;
+            int max=maxi(freq);
             int len=high-low+1;
-            int diff=len-maxi;
-            while(diff>k) {
-                char c=s.charAt(low);
-                freq[c-65]--;
+            int diff=len-max;
+            while(diff>k){
+                char lowch=s.charAt(low);
+                freq[lowch-'A']--;
                 low++;
-                maxi=maximum(freq);
+                max=maxi(freq);
                 len=high-low+1;
-                diff=len-maxi;
+                diff=len-max;
             }
-            res=Math.max(res,high-low+1);
+            ans=Math.max(ans,high-low+1);
             high++;
         }
-        return res;
+        return ans;
     }
 }
