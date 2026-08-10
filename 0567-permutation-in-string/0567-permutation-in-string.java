@@ -1,37 +1,33 @@
 class Solution {
-    public boolean permutation(StringBuilder sb, String s1) {
-        int n=s1.length();
-        int len=sb.length();
-        if(n!=len) return false;
+    public boolean permutation(String str,String s1) {
         int[] freq=new int[26];
-        for(int i=0;i<n;i++) {
+        for(int i=0;i<s1.length();i++){
             char ch=s1.charAt(i);
-            freq[ch-97]++;
+            freq[ch-'a']++;
         }
-        for(int i=0;i<n;i++){
-            char ch=sb.charAt(i);
-            freq[ch-97]--;
+        for(int i=0;i<str.length();i++){
+            char ch=str.charAt(i);
+            freq[ch-'a']--;
         }
-        for(int i=0;i<=25;i++){
-            if(freq[i]!=0) return false;
+        for(int i=0;i<26;i++){
+            if(freq[i]>0) return false;
         }
         return true;
     }
     public boolean checkInclusion(String s1, String s2) {
+        StringBuilder sb=new StringBuilder(s2);
         int n1=s1.length();
         int n2=s2.length();
+        if(n1>n2) return false;
         int low=0,high=0;
-        StringBuilder sb=new StringBuilder();
         while(high<n2) {
-            sb.append(s2.charAt(high));
-            if(high-low+1>n1){
-                sb.deleteCharAt(0);
+            while(high-low+1>n1) {
                 low++;
             }
-            if(high-low+1==n1) {
-                if(permutation(sb,s1)) return true;
+            if(high-low+1==n1){
+                String str=sb.substring(low,high+1);
+                if(permutation(str,s1)) return true;
             }
-            
             high++;
         }
         return false;
