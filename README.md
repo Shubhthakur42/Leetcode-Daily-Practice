@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0142-linked-list-cycle-ii) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0073-set-matrix-zeroes) |
 ## Simulation
 |  |
 | ------- |
