@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0015-3sum) |
+| [0048-rotate-image](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0128-longest-consecutive-sequence) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0012-integer-to-roman) |
+| [0048-rotate-image](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
 ## Prefix Sum
 |  |
@@ -192,4 +194,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0155-min-stack) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
