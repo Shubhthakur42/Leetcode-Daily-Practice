@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
 ## Prefix Sum
 |  |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
