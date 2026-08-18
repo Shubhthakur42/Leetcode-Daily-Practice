@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0485-max-consecutive-ones) |
 | [0739-daily-temperatures](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0739-daily-temperatures) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0238-product-of-array-except-self) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1004-max-consecutive-ones-iii) |
 ## Linked List
 |  |
