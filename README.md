@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0520-detect-capital](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1046-last-stone-weight) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -236,4 +239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0005-longest-palindromic-substring) |
+## Counting
+|  |
+| ------- |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 <!---LeetCode Topics End-->
