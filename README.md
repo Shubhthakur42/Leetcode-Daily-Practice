@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0771-jewels-and-stones) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
+| [0771-jewels-and-stones](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Two Pointers
