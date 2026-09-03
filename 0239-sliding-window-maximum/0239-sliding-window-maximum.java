@@ -5,26 +5,26 @@ class Solution {
         Deque<Integer> dq=new ArrayDeque<>();
         int j=0;
         for(int i=0;i<n;i++) {
-            // if it goes out of window then remove firstpeek
-            if(!dq.isEmpty() && dq.peekFirst()<=i-k){
+
+            //remove first element if it is not in sliding window
+            if(!dq.isEmpty() && dq.peekFirst()<=i-k) {
                 dq.pollFirst();
             }
 
-            //we have to add value only when new value smaller than current one
-            while(!dq.isEmpty() && nums[dq.peekLast()]<=nums[i]){
+            while(!dq.isEmpty() && nums[dq.peekLast()]<=nums[i]) {
                 dq.pollLast();
             }
 
-            //Add current index
             dq.offerLast(i);
 
-            //Add max when i>= first window
             if(i>=k-1){
                 ans[j]=nums[dq.peekFirst()];
                 j++;
             }
 
+
         }
         return ans;
+
     }
 }
