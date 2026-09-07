@@ -268,4 +268,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0584-find-customer-referee) |
+| [0595-big-countries](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
