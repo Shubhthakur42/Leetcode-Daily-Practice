@@ -264,4 +264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
