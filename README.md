@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0412-fizz-buzz](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0520-detect-capital](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0520-detect-capital) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
+| [0412-fizz-buzz](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0412-fizz-buzz) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0412-fizz-buzz) |
 ## Manacher
 |  |
 | ------- |
