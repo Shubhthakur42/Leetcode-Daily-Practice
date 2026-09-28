@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0412-fizz-buzz) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -306,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
