@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0485-max-consecutive-ones) |
+| [0605-can-place-flowers](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0605-can-place-flowers) |
 | [0739-daily-temperatures](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1004-max-consecutive-ones-iii) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0179-largest-number) |
+| [0605-can-place-flowers](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0605-can-place-flowers) |
 ## Dynamic Programming
 |  |
 | ------- |
