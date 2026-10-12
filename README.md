@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0771-jewels-and-stones) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0739-daily-temperatures) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
