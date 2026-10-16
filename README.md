@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0665-non-decreasing-array](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0665-non-decreasing-array) |
 | [0724-find-pivot-index](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0739-daily-temperatures) |
+| [0896-monotonic-array](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/Shubhthakur42/Leetcode-Daily-Practice/tree/master/1046-last-stone-weight) |
