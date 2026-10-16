@@ -1,24 +1,25 @@
 class Solution {
-    public boolean palindrome(String sb) {
-        int i=0;
-        int j=sb.length()-1;
-        while(i<j) {
-            if(sb.charAt(i)!=sb.charAt(j)) return false;
+    public boolean isCheck(String word){
+        int n=word.length();
+        int i=0, j=n-1;
+        while(i<=j){
+            if(word.charAt(i)!=word.charAt(j)) return false;
             i++;
             j--;
         }
         return true;
     }
     public boolean isPalindrome(String s) {
+        int n=s.length();
         StringBuilder sb=new StringBuilder();
-        for(int i=0;i<s.length();i++) {
+        for(int i=0;i<n;i++){
             char ch=s.charAt(i);
-            if((ch >=65 && ch<91) || (ch>=97 && ch<123) || (ch >= 48 && ch <= 57)){
+            if((ch>='a' && ch<='z') || (ch>='A' && ch<='Z') || (ch>='0' && ch<='9')){
                 sb.append(ch);
             }
         }
-        String str=sb.toString().toLowerCase();
-        System.out.println(str);
-        return palindrome(str);
+        String word=sb.toString().toLowerCase();
+        if(isCheck(word)) return true;
+        return false;
     }
 }
